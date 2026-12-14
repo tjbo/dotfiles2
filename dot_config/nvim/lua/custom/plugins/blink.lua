@@ -31,6 +31,9 @@ return {
 		--
 		-- See the fuzzy documentation for more information
 		fuzzy = { implementation = "prefer_rust_with_warning" },
+		enabled = function()
+			return vim.bo.filetype ~= "markdown"
+		end,
 	},
 	opts_extend = { "sources.default" },
 }

@@ -6,8 +6,7 @@ local hyper1Shortcuts = {
 	{ "C", "Chrome", "Google Chrome", 6 },
 	{ "D", "Desktop", "Desktop" },
 	{ "E", "Email", "Mail", 14 },
-	{ "F", "Finder", "Finder" },
-	-- { "F" , ""}, controlled by mission control but goes to last space if we want to use finder
+	{ "F", "Screaming Frog SEO Spider", "Screaming Frog SEO Spider" },
 	-- { "G" , ""},
 	-- { "H" , ""},
 	{ "I", "Inkscape", "Inkscape", 12 },
@@ -29,13 +28,14 @@ local hyper1Shortcuts = {
 
 -- for overlay apps, used with extra shift key
 local hyper2Shortcuts = {
+	{ "B", "Beekeeper Studio", "Beekeeper Studio" },
 	{ "C", "Contacts", "Contacts" },
 	{ "D", "Discord", "Discord" },
 	{ "F", "Finder", "Finder" },
 	{ "G", "Google Translate", "Google Translate" },
 	{ "K", "Keys", "Karabiner-Elements" },
 	{ "I", "Insomnia", "Insomnia" },
-	{ "M", "Metronome", "Tick", 11 },
+	{ "M", "Metronome", "Tick" },
 	{ "N", "Notes", "Notes" },
 	{ "P", "1Password", "1Password" },
 	{ "S", "System Settings", "System Settings" },
@@ -87,4 +87,11 @@ end
 -- Bind Cmd + Alt + D to Toggle Show Desktop
 hs.hotkey.bind({ "ctrl", "cmd", "alt", "shift" }, "down", function()
 	hs.spaces.toggleShowDesktop()
+end)
+
+hs.hotkey.bind({ "shift", "cmd" }, "M", function()
+	local win = hs.window.focusedWindow()
+	if win then
+		win:maximize()
+	end
 end)

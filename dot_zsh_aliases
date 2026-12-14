@@ -25,6 +25,9 @@ alias -- cdcvp='cd ~/.config/nvim/lua/custom/plugins/'
 alias -- ez='nvim ~/.local/share/chezmoi/dot_zshrc'
 alias -- eza='nvim ~/.local/share/chezmoi/dot_zsh_aliases'
 
+# edit brew
+alias -- eb='nvim ~/.local/share/chezmoi/run_once_install-packages.sh.tmpl'
+
 # edit vim files
 alias -- ev='nvim ~/.local/share/chezmoi/dot_config/nvim/init.lua'
 
@@ -51,7 +54,10 @@ alias -- cdppf='cd ~/Projects/productopia/functions'
 alias -- cdpr='cd ~/Projects/prototypable.io/'
 alias -- cdwd='cd ~/Projects/writing/dreams'
 alias -- cdwn='cd ~/Projects/writing/notes/'
-alias -- cds='cd ~/Projects/soberlivingjobs.com/'
+alias -- cdj='cd ~/Projects/jobs-platform/'
+alias -- cdja='cd ~/Projects/jobs-platform/app/'
+alias -- cdjw='cd ~/Projects/jobs-platform/workers/'
+alias -- cdjs='cd ~/Projects/jobs-platform/sites/'
 alias -- cdw='cd ~/Projects/writing/'
 
 # yarn

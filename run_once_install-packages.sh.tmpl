@@ -21,6 +21,7 @@ formulae=(
   node
   nvim
   pure
+  pnpm
   prettier
   ripgrep 
   aws-sam-cli
@@ -36,6 +37,7 @@ formulae=(
 
 casks=(
   audacity
+  beekeeper-studio
   brave-browser
   1password
   font-hack
@@ -47,6 +49,7 @@ casks=(
   karabiner-elements
   kitty
   nordvpn
+  screaming-frog-seo-spider
   transmission
   vlc
   whatsapp
@@ -63,13 +66,13 @@ casks+=(
 # install formulae
 for formula in "${formulae[@]}"; do
   echo "Installing formula: $formula"
-  brew install "$formula"
+  brew install -y "$formula"
 done
 
 # install casks
 for cask in "${casks[@]}"; do
   echo "Installing cask: $cask"
-  brew install --cask "$cask"
+  brew install -y --cask "$cask"
 done
 
 yarn set version 4.18.0

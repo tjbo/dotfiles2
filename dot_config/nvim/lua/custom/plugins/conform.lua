@@ -59,6 +59,8 @@ return {
 			javascriptreact = { "prettier" },
 			typescript = { "prettier" },
 			typescriptreact = { "prettier" },
+			yaml = { "yamlfmt" },
+			yml = { "yamlfmt" },
 		},
 	},
 }
